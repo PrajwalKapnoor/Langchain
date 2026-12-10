@@ -1,1 +1,30 @@
 
+
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+langchain-openai
+
+# Models and environment
+python-dotenv
+pydantic
+tiktoken
+
+# Document Loading
+pypdf
+beautifulsoup4
+
+# Text Splitting
+langchain-text-splitters
+
+# Embeddings and Vector Databases
+langchain-chroma
+chromadb
+faiss-cpu
+
+# Conversation Memory
+sqlalchemy
+
+# LangGraph and workflows
+langgraph
